@@ -10,20 +10,18 @@
 
 我喜欢通过书本、博客、帖子、开源项目及源码来学习相关知识；日常维护 [聚在工大](https://github.com/Chiu-xaH/HFUT-Schedule)（校园服务 Android 应用）、[DiffUpdater](https://github.com/Chiu-xaH/DiffUpdater)（增量更新 Android 库）、[SharedNav](https://github.com/Chiu-xaH/SharedNav)（容器共享&导航 KMP 库）等项目，累计产出 10w+ 行代码。最近在学习并沉淀 [AOSP 学习系列](https://github.com/Chiu-xaH/My-Aosp-Study)（从 Android 系统启动到应用启动到图形绘制的衔接流程图及流程梳理）；
 
-我的实习经历：2025-12～2026-03 蔚来系统应用与框架部，2026-05~2026-11 快手主站技术部。
+工作经历：2025-12～2026-03 蔚来系统应用与框架部（实习），2026-05~2026-11 快手主站技术部（实习）。2027-07+ 待定（校招）。
 
-我未来规划向 Android Framework 发展，希望能有更多的机会深入研究 View、图形绘制体系，动效等方面，给自己的目标是力争成长为本领域资深的工程师。
+未来规划向 Android Framework 发展，希望能有更多的机会深入研究 View、图形绘制体系，动效等方面，力争成长为本领域资深的工程师。
 
 ![](./profile-3d-contrib/profile-green-animate.svg)
 
 ## 动态
 ![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Chiu-xaH&custom_title=贡献图)
 
-## 联系方式
-zsh0908@outlook.com
+## 联系
+zsh0908@outlook.com（如24小时后未回复，可加急发送至 zsir0908@gmail.com）
 
-## PR 提醒
-
-向我项目提代码的时候，小改动例如 BugFix、新增轮子、组件等，可以直接提 PR，因为这些改动面都比较内聚。
-
-当改动面较大或者为新增需求，必须先开 issue 或者发邮件进行评审，不要突然就提，也不要把 AI 生成的代码直接不加审查地提进来，自己先 review 一下 AI 代码，英文注释删了没？改动面是不是最小？是否契合其他代码的风格？项目已有的轮子是不是没用上然后去重复造？等等...
+## 合作
+1. CR 或 issue，若在 24h 内未做回复可通过邮箱加急。
+2. 向项目提 PR 的时候，小改动例如 BugFix、新增轮子、组件等，可以直接提 PR，因为这些改动面都比较内聚；当改动面较大或者为新增需求，必须先开 issue 或者发邮件进行评审，不要突然就提交。
