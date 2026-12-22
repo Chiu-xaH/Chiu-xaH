@@ -20,9 +20,9 @@
 ![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Chiu-xaH&custom_title=贡献图)
 
 ## 联系
-zsh0908@outlook.com（如24小时后未回复，可加急发送至 zsir0908@gmail.com）
+zsh0908@outlook.com（如24小时后未回复，可能是被拦截，可加急发送至 zsir0908@gmail.com）
 
 ## 合作
-1. CR 或 issue，若在 24h 内未做回复可通过邮箱加急。
+1. CR 或 issue，若在 24h 内未做回复可通过上面的联系方式加急。
 2. 向项目提 PR 的时候，小改动例如 BugFix、新增轮子、组件等，可以直接提 PR，因为这些改动面都比较内聚；当改动面较大或者为新增需求，必须先开 issue 或者发邮件进行评审，不要突然就提交。
 3. Not outgoing，不喜社交，只想安安静静做自己的事。
